@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Anjani Jha
 
-<!--
-**anjanijhajha123-lab/anjanijhajha123-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Learning SRE | Observability | AWS  
+💼 Technical / Application Support Engineer (8+ years)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Tools
+- **Monitoring & Observability:** Grafana, Prometheus, Loki
+- **Cloud:** AWS (EC2, CloudWatch)
+- **Operations:** Incident Management, RCA, Production Support
+- **Tools:** SolarWinds, GoAnywhere MFT, Jenkins
+- **OS & Process:** Linux, ITIL
+- **Ticketing:** ServiceNow, Jira
+
+---
+
+## 📊 What I’m Working On
+- Building Grafana dashboards (metrics & logs)
+- Setting up alerts (CPU, app down)
+- Practicing AWS CloudWatch monitoring
+- Improving troubleshooting & RCA skills
+
+---
+
+## 📁 Featured Repositories
+- **grafana-observability-dashboards**  
+  Real dashboards & alert examples
+- **anjanijhajha123-lab**  
+  SRE & Observability practice lab
+
+---
+
+## 🎯 Career Goal
+Transitioning into an **SRE / Observability-focused role** with strong AWS exposure.
+
+---
+
+## 📫 Connect
+- GitHub: @anjanijhajha123
